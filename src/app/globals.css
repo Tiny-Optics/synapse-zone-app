@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #effbff;
+  --foreground: #3e494a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-display-lg  { font-size: 3.5rem;  font-weight: 500; line-height: 1.1; }
+  .text-headline-md { font-size: 1.75rem; font-weight: 500; line-height: 1.2; }
+  .text-title-md    { font-size: 1.125rem; font-weight: 500; line-height: 1.4; }
+  .text-body-lg     { font-size: 1rem;    font-weight: 300; line-height: 1.6; }
+  .text-label-md    { font-size: 0.75rem; font-weight: 500; line-height: 1.4; }
+}
